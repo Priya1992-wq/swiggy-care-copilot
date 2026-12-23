@@ -1,19 +1,20 @@
 # Swiggy Care Copilot
 
-Customer support agent ke liye AI copilot.
+Customer support agent  AI copilot.
 
 ## working
-- Customer ka message padh ke issue samajhta hai
-- Sahi category batata hai - Late delivery, Wrong item, Cold food, etc.
-- Agent ko suggested solution deta hai
+- Read the customer maggage and understand the issue
+- predicts the correct category-Late delivery, worng item,cold food etc
+- gives the agent a suggested solution 
+
 
 ## Files
-- generate_data.py - Dummy data banata hai
-- features.py - Message se features nikalta hai
-- model.py - Issue predict karta hai
+- generate_data.py - creates synthetic dummy data
+- features.py - extracts features from the message
+- model.py - predicts the issue
 - app.py - Streamlit app
 
-## how to work
+## how to run
 pip install -r requirements.txt
 python src/generate_data.py
 streamlit run app.py
